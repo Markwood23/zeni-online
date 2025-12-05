@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zeni - Document Workspace for Students</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="header-left">
+                <a href="/" class="logo">Zeni</a>
+                <span class="header-email">/ hello@zeni.app</span>
+            </div>
+            <nav class="nav-desktop">
+                <a href="#features">Features</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#pricing">Pricing</a>
+            </nav>
+            <div class="header-right">
+                <a href="#" class="btn btn-outline">Log In</a>
+                <a href="#" class="btn btn-primary">Get Started</a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Nav -->
+        <nav class="nav-mobile" id="nav-mobile">
+            <a href="#features">Features</a>
+            <a href="#how-it-works">How It Works</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#" class="btn btn-outline">Log In</a>
+            <a href="#" class="btn btn-primary">Get Started</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1 class="hero-title">Your Documents, Simplified.<br>From Paper to Digital in Seconds.</h1>
+            <p class="hero-subtitle">Scan, edit, convert, fax & ask AI – the all-in-one document workspace built for students.</p>
+            <form class="signup-form" action="#" method="POST">
+                <div class="input-wrapper">
+                    <svg class="input-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                    <input type="email" placeholder="Your Email" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-large">Get Early Access</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="features-header">
+                <h2 class="section-title">Core Features</h2>
+                <a href="#" class="explore-link">Explore All <span class="arrow">→</span></a>
+            </div>
+            <div class="features-grid">
+                <!-- Scan Card -->
+                <div class="feature-card feature-card-green">
+                    <span class="feature-tag">CAPTURE</span>
+                    <h3 class="feature-title">Scan</h3>
+                    <p class="feature-desc">Turn paper into clean, professional PDFs instantly. Auto-edge detection, perspective correction, and enhancement filters.</p>
+                    <div class="feature-footer">
+                        <span class="feature-stat">Instant</span>
+                        <span class="feature-stat-value">PDF Export</span>
+                    </div>
+                    <button class="feature-arrow" aria-label="Learn more about Scan">→</button>
+                </div>
+                <!-- Edit Card -->
+                <div class="feature-card feature-card-dark">
+                    <span class="feature-tag">MODIFY</span>
+                    <h3 class="feature-title">Edit</h3>
+                    <p class="feature-desc">Fill forms, add text, sign documents digitally. No more printing and rescanning.</p>
+                    <div class="feature-footer">
+                        <span class="feature-stat">Digital</span>
+                        <span class="feature-stat-value">Signatures</span>
+                    </div>
+                    <button class="feature-arrow" aria-label="Learn more about Edit">→</button>
+                </div>
+                <!-- Convert Card -->
+                <div class="feature-card feature-card-purple">
+                    <span class="feature-tag">TRANSFORM</span>
+                    <h3 class="feature-title">Convert</h3>
+                    <p class="feature-desc">Switch between PDF, DOCX, images. Merge, split, and compress files for any portal.</p>
+                    <div class="feature-footer">
+                        <span class="feature-stat">All Formats</span>
+                        <span class="feature-stat-value">Supported</span>
+                    </div>
+                    <button class="feature-arrow" aria-label="Learn more about Convert">→</button>
+                </div>
+                <!-- Ask AI Card -->
+                <div class="feature-card feature-card-yellow">
+                    <span class="feature-tag">ASSIST</span>
+                    <h3 class="feature-title">Ask AI</h3>
+                    <p class="feature-desc">Get instant help understanding documents, summarizing handouts, or drafting emails.</p>
+                    <div class="feature-footer">
+                        <span class="feature-stat">Smart</span>
+                        <span class="feature-stat-value">Assistance</span>
+                    </div>
+                    <button class="feature-arrow" aria-label="Learn more about Ask AI">→</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <h2 class="section-title center">How It Works</h2>
+            <p class="section-subtitle center">Three simple steps to manage all your documents</p>
+            <div class="steps-grid">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3 class="step-title">Capture</h3>
+                    <p class="step-desc">Scan or upload your document using your phone camera</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3 class="step-title">Process</h3>
+                    <p class="step-desc">Edit, sign, convert, or ask AI for help with your document</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3 class="step-title">Share</h3>
+                    <p class="step-desc">Send via WhatsApp, email, or fax to anyone, anywhere</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problems Section -->
+    <section class="problems">
+        <div class="container">
+            <h2 class="section-title center">Say Goodbye To...</h2>
+            <div class="problems-grid">
+                <div class="problem-card">
+                    <span class="problem-icon">🏪</span>
+                    <h3>Café Scanners</h3>
+                    <p>No more waiting in line or paying for low-quality scans</p>
+                </div>
+                <div class="problem-card">
+                    <span class="problem-icon">🖨️</span>
+                    <h3>Print-Sign-Scan</h3>
+                    <p>No more printing forms just to sign and scan them again</p>
+                </div>
+                <div class="problem-card">
+                    <span class="problem-icon">🔄</span>
+                    <h3>Format Headaches</h3>
+                    <p>No more struggling to convert files for different portals</p>
+                </div>
+                <div class="problem-card">
+                    <span class="problem-icon">😵</span>
+                    <h3>Confusing Documents</h3>
+                    <p>No more guessing what forms and letters mean</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Audience Section -->
+    <section class="audience">
+        <div class="container">
+            <h2 class="section-title center">Built For Students Like You</h2>
+            <div class="audience-grid">
+                <div class="audience-card">
+                    <div class="audience-icon">🎓</div>
+                    <h3>University Students</h3>
+                    <p>Submit NSS forms, transcripts, assignments, and scholarship applications with ease</p>
+                </div>
+                <div class="audience-card">
+                    <div class="audience-icon">📚</div>
+                    <h3>SHS & College Applicants</h3>
+                    <p>Handle application forms, scholarship docs, and visa paperwork stress-free</p>
+                </div>
+                <div class="audience-card">
+                    <div class="audience-icon">💼</div>
+                    <h3>Working Graduates</h3>
+                    <p>Quick access to certificates, letters, and documents for HR and agencies</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2 class="cta-title">Ready to simplify your document workflow?</h2>
+            <p class="cta-subtitle">Join thousands of students already using Zeni</p>
+            <a href="#" class="btn btn-primary btn-large">Get Started Free</a>
+            <p class="cta-note">Available on Android. iOS coming soon.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="/" class="logo">Zeni</a>
+                    <p>The all-in-one document workspace for students.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Product</h4>
+                        <a href="#features">Features</a>
+                        <a href="#pricing">Pricing</a>
+                        <a href="#">Download</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Company</h4>
+                        <a href="#">About</a>
+                        <a href="#">Blog</a>
+                        <a href="#">Careers</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Support</h4>
+                        <a href="#">Help Center</a>
+                        <a href="#">Contact</a>
+                        <a href="#">Status</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Legal</h4>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Zeni. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter">𝕏</a>
+                    <a href="#" aria-label="Instagram">📷</a>
+                    <a href="#" aria-label="LinkedIn">in</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
